@@ -1,0 +1,8 @@
+/Users/nandnandan/Documents/personal/task-manager/backend/src/main/java/com/example/taskmanager/TaskmanagerApplication.java
+/Users/nandnandan/Documents/personal/task-manager/backend/src/main/java/com/example/taskmanager/config/CorsConfig.java
+/Users/nandnandan/Documents/personal/task-manager/backend/src/main/java/com/example/taskmanager/controller/AiController.java
+/Users/nandnandan/Documents/personal/task-manager/backend/src/main/java/com/example/taskmanager/controller/TaskController.java
+/Users/nandnandan/Documents/personal/task-manager/backend/src/main/java/com/example/taskmanager/entity/Task.java
+/Users/nandnandan/Documents/personal/task-manager/backend/src/main/java/com/example/taskmanager/repository/TaskRepository.java
+/Users/nandnandan/Documents/personal/task-manager/backend/src/main/java/com/example/taskmanager/service/AiService.java
+/Users/nandnandan/Documents/personal/task-manager/backend/src/main/java/com/example/taskmanager/service/TaskService.java

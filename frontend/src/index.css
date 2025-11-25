@@ -1,0 +1,164 @@
+/* Global Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Inter", system-ui, sans-serif;
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+/* Light & Dark Mode Background */
+body {
+  background: var(--bg);
+  color: var(--text);
+  padding: 2rem;
+}
+
+/* THEME VARIABLES */
+:root {
+  --bg: #eef2f7;
+  --card-bg: #ffffffcc;
+  --text: #222;
+  --primary: #4a90e2;
+  --danger: #e94b4b;
+  --success: #38a169;
+  --shadow: rgba(0,0,0,0.1);
+}
+
+body.dark {
+  --bg: #1f1f1f;
+  --card-bg: #2a2a2acc;
+  --text: #e5e5e5;
+  --primary: #5699ff;
+  --danger: #ff6b6b;
+  --success: #76e09a;
+  --shadow: rgba(0,0,0,0.6);
+}
+
+/* Smooth Fade Animation */
+.fade-in {
+  animation: fadeIn 0.4s ease;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0 }
+  to { opacity: 1 }
+}
+
+/* App container */
+.app-container {
+  max-width: 700px;
+  margin: auto;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 2rem;
+}
+
+.theme-toggle {
+  border: none;
+  background: var(--card-bg);
+  padding: 0.5rem 1rem;
+  border-radius: 8px;
+  cursor: pointer;
+  box-shadow: 0 4px 10px var(--shadow);
+}
+
+/* Header */
+.app-title {
+  text-align: center;
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 1.5rem;
+}
+
+/* Cards */
+.card {
+  background: var(--card-bg);
+  padding: 1.4rem;
+  border-radius: 12px;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 4px 14px var(--shadow);
+  margin-bottom: 1.3rem;
+  animation: fadeIn 0.3s ease;
+}
+
+/* Inputs */
+input, textarea {
+  width: 100%;
+  padding: 0.8rem;
+  border: 1px solid #cccccc50;
+  border-radius: 8px;
+  margin-bottom: 1rem;
+  font-size: 1rem;
+  background: var(--card-bg);
+  color: var(--text);
+}
+
+input:focus, textarea:focus {
+  outline: none;
+  border-color: var(--primary);
+  box-shadow: 0 0 4px var(--primary);
+}
+
+/* Buttons */
+.btn {
+  padding: 0.7rem 1.2rem;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  color: white;
+}
+
+.btn-primary {
+  background: var(--primary);
+}
+
+.btn-primary:hover {
+  filter: brightness(1.1);
+}
+
+.btn-danger {
+  background: var(--danger);
+}
+
+.btn-danger:hover {
+  filter: brightness(1.1);
+}
+
+.btn-success {
+  background: var(--success);
+}
+
+.btn-success:hover {
+  filter: brightness(1.1);
+}
+
+/* Task title */
+.task-title {
+  font-size: 1.3rem;
+  font-weight: 600;
+  margin-bottom: 0.4rem;
+}
+
+/* Completed animation */
+.task-completed {
+  text-decoration: line-through;
+  opacity: 0.6;
+  transform: scale(0.97);
+  transition: 0.2s ease;
+}
+
+.task-desc {
+  opacity: 0.8;
+  margin-bottom: 1rem;
+}
+
+.task-actions {
+  display: flex;
+  gap: 10px;
+}
